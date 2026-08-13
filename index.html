@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplicationsTracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Job Application Tracker</h1>
+        <p>Track your job applications, interviews and offers all in one place</p>
+    </header>
+
+    <main>
+
+    <section class="summary-section" id="summary-section">
+        <div class="summary">
+            <div class="applications-summary" id="applications-summary">
+                <i class="fa-solid fa-briefcase"></i>
+                <div class="text-container">
+                    <h2>Total Applications</h2>
+                    <span id="total-applications-number" class="total-applications-number"></span>
+                </div>
+            </div>
+            <div class="interviews-summary">
+                <i class="fa-solid fa-user-group"></i>
+                <div class="text-container">
+                    <h2>Interviews</h2>
+                    <span id="total-interviews-number" class="total-interviews-number"></span>
+                </div>
+            </div>
+            <div class="offers-summary">
+                <i class="fa-solid fa-trophy"></i>
+                <div class="text-container">
+                    <h2>Offers</h2>
+                    <span id="total-offers-number" class="total-offers-number"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="applications-container">
+        <section class="add-application" id="add-application">
+            <div class="application-form">
+                <form id="current-application">
+                    <h2>Add application</h2>
+                    <div class="company-section">
+                        <label for="company-input">Company</label>
+                        <input type="text"  id="company-input" autocomplete="off" placeholder="e.g Google" required>
+                    </div>
+                    <div class="position-section">
+                        <label for="position-input">Position</label>
+                        <input type="text"  id="position-input" autocomplete="off" placeholder="e.g Junior Frontend Developer" required>
+                    </div>
+                    <div class="location-section">
+                        <label for="location-input">Location</label>
+                        <input type="text"  id="location-input" autocomplete="off" placeholder="e.g London" required>
+                    </div>
+                    <div class="date-section">
+                        <label for="date-input">Date Applied</label>
+                        <input type="date"  id="date-input" autocomplete="off" required>
+                    </div>
+                    <div class="status-section">
+                        <label for="status-input">Status</label>
+                        <select id="status-input" required>
+                            <option value="applied">Applied</option>
+                            <option value="interview">Interview</option>
+                            <option value="offer">Offer</option>
+                            <option value="rejected">Rejected</option>
+                            <option value="withdrawn">Withdrawn</option>
+                        </select>
+                    </div>
+                    <div class="job-section">
+                        <label for="job-input">Job Link</label>
+                        <input type="url"  id="job-input" autocomplete="off" placeholder="https://example.com/job/123">
+                    </div>
+                    <div class="submit-section">
+                        <button type="submit" id="submit-button" class="submit-button">
+                            <span>Add Application</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+
+        <section>
+            <div class="your-applications" id="your-applications">
+                <div class="your-applications-header">
+                    <h2>Your Applications</h2>
+                    <div class="filter">
+                        <form id="filter">
+                            <label for="filter-input">Filter by status:</label>
+                            <select id="filter-input">
+                                <option value="all">All Statuses</option>
+                                <option value="applied">Applied</option>
+                                <option value="interview">Interview</option>
+                                <option value="offer">Offer</option>
+                                <option value="rejected">Rejected</option>
+                                <option value="withdrawn">Withdrawn</option>
+                            </select>
+                        </form>
+                    </div>
+                </div>
+                <div class="your-application-cards" id="your-application-cards"></div>
+            </div>
+        </section>
+    </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
